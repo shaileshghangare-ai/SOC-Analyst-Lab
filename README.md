@@ -3,6 +3,9 @@
 
 
 \## Overview
+## SOC Dashboard Preview
+
+![SOC Threat Monitor](dashboard-preview.webp)
 
 A Windows-based cybersecurity portfolio project for
 
