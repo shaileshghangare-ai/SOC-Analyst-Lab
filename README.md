@@ -13,37 +13,37 @@ A Windows-based cybersecurity portfolio project for security log analysis, event
 - Windows Security Event Log Collection
 - Python Automated Detection Engine
 
-\- Streamlit SOC Dashboard
+- Streamlit SOC Dashboard
 
-\- Security Event Timeline and Charts
+- Security Event Timeline and Charts
 
-\- Event Search and Priority Filters
+- Event Search and Priority Filters
 
-\- MITRE ATT\&CK Investigation Reference
+- MITRE ATT\&CK Investigation Reference
 
-\- Logon ID Correlation
+- Logon ID Correlation
 
-\- CSV Report Generation
+- CSV Report Generation
 
-\- Automated Regression Testing
+- Automated Regression Testing
 
-\## Verified Results
+## Verified Results
 
-\- Security Events Analyzed: 1000
+- Security Events Analyzed: 1000
 
-\- Successful Logins: 12
+- Successful Logins: 12
 
-\- Failed Logins: 0
+- Failed Logins: 0
 
-\- Special Privilege Events: 11
+- Special Privilege Events: 11
 
-\- Correlated Privilege Events: 11
+- Correlated Privilege Events: 11
 
-\- Automated Analyzer Tests: 6/6 PASS
+- Automated Analyzer Tests: 6/6 PASS
 
 
 
-\## Technologies
+## Technologies
 
 Python, PowerShell, Streamlit, Pandas, Altair,
 
@@ -51,7 +51,7 @@ Windows Event Logs, MITRE ATT\&CK and Git.
 
 
 
-\## Run
+## Run
 
 Collect authorized Windows security events into
 
@@ -67,13 +67,13 @@ python -m streamlit run dashboard/app.py --server.address 127.0.0.1
 
 
 
-\## Testing
+## Testing
 
 python tests/test\_analyzer.py
 
 
 
-\## Limitations
+## Limitations
 
 This is a lightweight educational SOC monitoring prototype,
 
@@ -87,7 +87,7 @@ Private security logs are excluded from this repository.
 
 
 
-\## Author
+## Author
 
 Shailesh Ghangare
 
