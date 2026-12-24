@@ -1,25 +1,17 @@
-\# SOC Threat Detection \& Incident Response Lab
+# SOC Threat Detection & Incident Response Lab
 
+## Overview
 
+A Windows-based cybersecurity portfolio project for security log analysis, event classification, threat investigation and authentication correlation.
 
-\## Overview
 ## SOC Dashboard Preview
 
-![SOC Threat Monitor](dashboard-preview.webp)
+![SOC Threat Monitor](Screenshot%202026-12-24%20123309.png)
 
-A Windows-based cybersecurity portfolio project for
+## Features
 
-security log analysis, event classification, threat
-
-investigation and authentication correlation.
-
-
-
-\## Features
-
-\- Windows Security Event Log Collection
-
-\- Python Automated Detection Engine
+- Windows Security Event Log Collection
+- Python Automated Detection Engine
 
 \- Streamlit SOC Dashboard
 
@@ -34,8 +26,6 @@ investigation and authentication correlation.
 \- CSV Report Generation
 
 \- Automated Regression Testing
-
-
 
 \## Verified Results
 
